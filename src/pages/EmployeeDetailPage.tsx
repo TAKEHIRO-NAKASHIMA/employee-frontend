@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, useNavigate, useParams } from "react-router-dom";
+import { useNavigate, useParams } from "react-router-dom";
 import { deleteEmployee, getEmployeeById } from "../api/employeeApi";
 import type { Employee } from "../types/employee";
 import Layout from "../components/Layout";
